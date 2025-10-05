@@ -1,0 +1,103 @@
+{
+  "@@locale": "en",
+  "appTitle": "Mental AI",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "welcome": "Welcome",
+  "@welcome": {
+    "description": "Welcome message"
+  },
+  "signIn": "Sign In",
+  "@signIn": {
+    "description": "Sign in button text"
+  },
+  "signUp": "Sign Up",
+  "@signUp": {
+    "description": "Sign up button text"
+  },
+  "email": "Email",
+  "@email": {
+    "description": "Email input label"
+  },
+  "password": "Password",
+  "@password": {
+    "description": "Password input label"
+  },
+  "forgotPassword": "Forgot Password?",
+  "@forgotPassword": {
+    "description": "Forgot password link text"
+  },
+  "chat": "Chat",
+  "@chat": {
+    "description": "Chat tab label"
+  },
+  "doctors": "Doctors",
+  "@doctors": {
+    "description": "Doctors tab label"
+  },
+  "appointments": "Appointments",
+  "@appointments": {
+    "description": "Appointments tab label"
+  },
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile tab label"
+  },
+  "subscription": "Subscription",
+  "@subscription": {
+    "description": "Subscription tab label"
+  },
+  "howCanIHelp": "How can I help you today?",
+  "@howCanIHelp": {
+    "description": "AI chat initial message"
+  },
+  "typeMessage": "Type your message...",
+  "@typeMessage": {
+    "description": "Chat input placeholder"
+  },
+  "mentalHealthSupport": "Mental Health Support",
+  "@mentalHealthSupport": {
+    "description": "Mental health support title"
+  },
+  "findDoctor": "Find a Doctor",
+  "@findDoctor": {
+    "description": "Find doctor button text"
+  },
+  "bookAppointment": "Book Appointment",
+  "@bookAppointment": {
+    "description": "Book appointment button text"
+  },
+  "premiumFeatures": "Premium Features",
+  "@premiumFeatures": {
+    "description": "Premium features title"
+  },
+  "upgradeNow": "Upgrade Now",
+  "@upgradeNow": {
+    "description": "Upgrade subscription button text"
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Language setting label"
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings title"
+  },
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout button text"
+  },
+  "emergency": "Emergency",
+  "@emergency": {
+    "description": "Emergency button text"
+  },
+  "callEmergency": "Call Emergency Services",
+  "@callEmergency": {
+    "description": "Call emergency services button"
+  },
+  "crisis": "If you're in crisis, please call emergency services immediately",
+  "@crisis": {
+    "description": "Crisis warning message"
+  }
+}
